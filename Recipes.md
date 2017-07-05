@@ -1,6 +1,6 @@
 This is the list of useful code snippets which use wmd-relax.
 
-Adding the recipe created by @wbecker in https://github.com/src-d/wmd-relax/issues/14
+Adding the recipe created by [@wbecker](https://github.com/wbecker) in https://github.com/src-d/wmd-relax/issues/14
 
 ### Recipe 1
 
