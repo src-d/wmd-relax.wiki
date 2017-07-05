@@ -4,7 +4,7 @@ Adding the recipe created by [@wbecker](https://github.com/wbecker) in https://g
 
 ### Recipe 1
 
-I've been playing with this code and have it working with fetch_20newsgroups from sklearn, just to test it out, but have been coming up with a bunch of useful code snippets that might be useful for other people who are using this. Could you maybe turn on the wiki so I can share these?
+I've been playing with this code and have it working with fetch_20newsgroups from sklearn, just to test it out, but have been coming up with a bunch of useful code snippets that might be useful for other people who are using this. 
 
 For example, I have enabled the logs to see what is going on inside by adding this:
 
